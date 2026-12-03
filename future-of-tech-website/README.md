@@ -2,7 +2,7 @@
 
 A three-page responsive website about emerging technology in space and on the road, built with HTML, CSS, JavaScript and Bootstrap 5.
 
-**Live site:** https://bigfatmac45.github.io/REPO-NAME/
+**Live site:** https://bigfatmac45.github.io/future-of-tech-website/
 
 <!-- After deploying, add a screenshot: ![Home page](images/screenshot.png) -->
 
@@ -48,7 +48,7 @@ The form is front-end only: it validates input and shows a confirmation, but doe
 - Home hero: photo by Athena on [Pexels](https://www.pexels.com/photo/black-and-gray-motherboard-2582937/)
 - Information hero: photo by Pixabay on [Pexels](https://www.pexels.com/photo/high-angle-view-of-a-man-256381/)
 - Artemis II mission map: NASA
-
-## Context
-
-Built for Front-End Web Development (ST0501) in Year 1 of the Diploma in Applied AI & Analytics at Singapore Polytechnic, then restructured for GitHub Pages.
+- Vehicle Sensor: [Behance](https://www.behance.net/gallery/56001209/Generic-car-update/modules/330040133)
+- Automated Cars: [Unsplash](https://unsplash.com/s/photos/autonomous-vehicle)
+- Satellite: [Pexels](https://www.pexels.com/es-es/foto/vuelo-tierra-espacio-vehiculo-586056/)
+- Software-Defined Vehicle: [Sonatus](https://www.sonatus.com/blog/what-is-a-software-defined-vehicle/)
