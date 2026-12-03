@@ -1,0 +1,60 @@
+@charset "UTF-8";
+/*
+Author: Dhiren
+File: index.css (Home page)
+*/
+
+body {
+    background: linear-gradient(to top, #9bafd9, #103783);
+}
+
+.hero {
+    background-image: url("../images/hero-motherboard.jpg");
+}
+
+/* Cards grow slightly on hover */
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* "Learn more" button that fills from left to right on hover */
+.custom-fill-btn {
+    position: relative;
+    display: inline-block;
+    width: 30%;
+    min-width: 130px;
+    color: #212529;
+    border: 2px solid #212529;
+    background-color: transparent;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.custom-fill-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #212529;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+    z-index: -1;
+}
+
+.custom-fill-btn:hover::before {
+    transform: scaleX(1);
+}
+
+.custom-fill-btn:hover {
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 5%;
+    }
+}

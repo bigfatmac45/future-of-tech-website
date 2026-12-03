@@ -1,0 +1,134 @@
+<!--
+Author: Dhiren
+File: information.html (Information)
+-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Information | Future of Technology</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/information.css">
+    </head>
+
+    <!-- Scrollspy watches the page scroll and highlights the matching sidebar link -->
+    <body data-bs-spy="scroll" data-bs-target="#scrollspySidebar" data-bs-root-margin="0px 0px -60%" tabindex="0">
+        <nav class="navbar navbar-expand-md navbar-light fixed-top bg-white">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="information.html">Information</a></li>
+                        <li class="nav-item"><a class="nav-link" href="form.html">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h1>Discover more about tech</h1>
+                        <p>Click the links on the side to jump to a topic</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container-fluid">
+            <div class="row">
+
+                <!-- Scrollspy sidebar (hidden on small screens) -->
+                <nav id="scrollspySidebar" class="col-md-3 d-none d-md-block bg-light sidebar pt-5">
+                    <ul class="nav nav-pills flex-column">
+                        <li class="nav-item"><a class="nav-link" href="#spaceComms">Satellite Communication</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#artemis">Artemis Missions</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#softwareVehicles">Software Vehicles</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#aiVehicles">AI in Vehicles</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Topics -->
+                <div class="col-md-9">
+                    <section id="spaceComms" class="topic pt-5 mx-2">
+                        <h2 class="h3 mb-3">Satellite Communication</h2>
+                        <div class="topic-body">
+                            <img alt="A network of satellites linked above the Earth" class="topic-img" src="images/satellites.jpg">
+                            <p>Next-generation constellations, with thousands of satellites linked by lasers, are enabling ultra-fast global communications and enhanced Earth monitoring. Companies like SpaceX, Amazon (Kuiper), and OneWeb are at the forefront, leveraging falling launch costs and new quantum encryption standards. This supports precise environmental monitoring and real-time data relay for everything from disaster response to global internet coverage.</p>
+                        </div>
+                    </section>
+
+                    <section id="artemis" class="topic pt-5 mx-2">
+                        <h2 class="h3 mb-3">Artemis Missions</h2>
+                        <div class="topic-body topic-body-reverse">
+                            <img alt="NASA map of the Artemis II flight path around the Moon" class="topic-img" src="images/artemis-ii-map.jpg">
+                            <div>
+                                <p>The Artemis program is a series of NASA-led lunar missions, representing the most ambitious push for human space exploration since Apollo. The goals are to establish a sustainable presence on and around the Moon, foster international and commercial partnerships, enable scientific discovery, and develop the expertise needed for future missions to Mars.</p>
+                                <p>Artemis II is the program's first crewed mission: four astronauts flying around the Moon along the path tested by the uncrewed Artemis&nbsp;I.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="softwareVehicles" class="topic pt-5 mx-2">
+                        <h2 class="h3 mb-3">Software-Defined Vehicles</h2>
+                        <div class="topic-body">
+                            <img alt="Dashboard of a software-defined vehicle" class="topic-img" src="images/software-defined-vehicle.jpg">
+                            <p>Software-defined vehicles (SDVs) represent a major transformation in the automotive industry, where a vehicle’s functions and features are primarily controlled, managed, and enhanced through software rather than traditional hardware. This shift enables continuous upgrades and new capabilities throughout the vehicle’s lifecycle, fundamentally changing how cars are designed, maintained, and experienced.</p>
+                        </div>
+                    </section>
+
+                    <section id="aiVehicles" class="topic pt-5 mb-5 mx-2">
+                        <h2 class="h3 mb-3">AI in Vehicles</h2>
+                        <div class="topic-body topic-body-reverse">
+                            <img alt="Diagram of the sensors placed around a modern car" class="topic-img" src="images/car-sensors.jpg">
+                            <div>
+                                <p>AI-driven sensors, cameras, radar, and LIDAR enable features like adaptive cruise control, automatic emergency braking, and lane-keeping assist. These technologies will become standard, drastically improving road safety.</p>
+                                <p>AI can help by taking in data from multiple sources, such as built-in cameras and pressure sensors, and combining it into one tangible result, allowing the data to be used more efficiently.</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer with name and link to YouTube -->
+        <footer class="bg-white">
+            <div class="container d-flex justify-content-between align-items-center">
+                <span class="text-dark">Made by Dhiren</span>
+                <button type="button" class="btn btn-dark my-2 rounded-circle d-inline-flex align-items-center justify-content-center youtube-btn" data-bs-toggle="modal" data-bs-target="#youtubeModal" aria-label="Open YouTube channel">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19.615 3.184C21.072 3.604 22 4.958 22 6.5v11c0 1.542-.928 2.896-2.385 3.316C17.915 21.374 12 21.5 12 21.5s-5.915-.126-7.615-.684C2.928 20.396 2 19.042 2 17.5v-11C2 4.958 2.928 3.604 4.385 3.184 6.085 2.626 12 2.5 12 2.5s5.915.126 7.615.684zM10 15.5l6-3.5-6-3.5v7z"/>
+                    </svg>
+                </button>
+            </div>
+        </footer>
+
+        <!-- Confirmation before leaving for YouTube -->
+        <div class="modal fade" id="youtubeModal" tabindex="-1" aria-labelledby="youtubeModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="youtubeModalLabel">Leaving the Site</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">Do you wish to proceed to my YouTube channel?</div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancel</button>
+                        <a href="https://www.youtube.com/@bigfatmac45" target="_blank" rel="noopener" class="btn btn-success">Visit Channel</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    </body>
+</html>

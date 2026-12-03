@@ -1,0 +1,38 @@
+@charset "UTF-8";
+/*
+Author: Dhiren
+File: style.css (shared by every page)
+*/
+
+body {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 16px;
+}
+
+/* Hero banner (each page sets its own background image) */
+.hero {
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 80px 20px;
+    margin-top: 56px; /* height of the fixed navbar */
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    min-height: 50px;
+    text-align: center;
+}
+
+.youtube-btn {
+    width: 48px;
+    height: 48px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+    }
+}

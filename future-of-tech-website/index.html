@@ -1,0 +1,116 @@
+<!--
+Author: Dhiren
+File: index.html (Home)
+-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Future of Technology</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/index.css">
+    </head>
+
+    <body class="d-flex flex-column min-vh-100">
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-md navbar-light fixed-top bg-white">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="information.html">Information</a></li>
+                        <li class="nav-item"><a class="nav-link" href="form.html">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero section -->
+        <section class="hero">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h1>Say hello to the future</h1>
+                        <p>Here you can learn more about where technology is headed</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Text under hero section -->
+        <div class="container">
+            <div class="row mt-5 ms-1">
+                <p class="text-white">Feel free to check out the different sections of this website.</p>
+                <p class="text-white">Make sure to spend some time to provide feedback to help improve the user experience.</p>
+            </div>
+        </div>
+
+        <!-- Cards linking to each topic on the Information page -->
+        <main class="container mt-4 mb-2 pb-5 flex-grow-1" id="main">
+            <div class="container my-3">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <img alt="Satellites orbiting above the Earth" class="card-img-top mb-3" loading="lazy" src="images/satellites.jpg">
+                                <h2 class="h4 card-title text-center">Technology in Space</h2>
+                                <p>Click the button below to find out more about the Artemis Space Missions and Advanced Satellite Systems.</p>
+                                <a href="information.html#spaceComms" class="btn btn-outline-dark custom-fill-btn mt-3">Learn more</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <img alt="A self-driving car on the road" class="card-img-top mb-3" loading="lazy" src="images/autonomous-car.jpg">
+                                <h2 class="h4 card-title text-center">Technology on the Road</h2>
+                                <p>Click the button below to find out more about how software and AI are going to be implemented into cars.</p>
+                                <a href="information.html#softwareVehicles" class="btn btn-outline-dark custom-fill-btn mt-3">Learn more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer with name and link to YouTube -->
+        <footer class="bg-white">
+            <div class="container d-flex justify-content-between align-items-center">
+                <span class="text-dark">Made by Dhiren</span>
+                <button type="button" class="btn btn-dark my-2 rounded-circle d-inline-flex align-items-center justify-content-center youtube-btn" data-bs-toggle="modal" data-bs-target="#youtubeModal" aria-label="Open YouTube channel">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19.615 3.184C21.072 3.604 22 4.958 22 6.5v11c0 1.542-.928 2.896-2.385 3.316C17.915 21.374 12 21.5 12 21.5s-5.915-.126-7.615-.684C2.928 20.396 2 19.042 2 17.5v-11C2 4.958 2.928 3.604 4.385 3.184 6.085 2.626 12 2.5 12 2.5s5.915.126 7.615.684zM10 15.5l6-3.5-6-3.5v7z"/>
+                    </svg>
+                </button>
+            </div>
+        </footer>
+
+        <!-- Confirmation before leaving for YouTube -->
+        <div class="modal fade" id="youtubeModal" tabindex="-1" aria-labelledby="youtubeModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="youtubeModalLabel">Leaving the Site</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">Do you wish to proceed to my YouTube channel?</div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancel</button>
+                        <a href="https://www.youtube.com/@bigfatmac45" target="_blank" rel="noopener" class="btn btn-success">Visit Channel</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    </body>
+</html>
